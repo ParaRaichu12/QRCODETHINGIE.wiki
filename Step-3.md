@@ -1,0 +1,1 @@
+Click "finish" and make sure "mark export as public" is turned on.
