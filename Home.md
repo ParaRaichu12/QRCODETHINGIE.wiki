@@ -1,1 +1,1 @@
-Welcome to the QRCODETHINGIE wiki!
+Click the links:
