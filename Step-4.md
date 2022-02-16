@@ -1,1 +1,1 @@
-Now go to [The QR Code Generator](the-qrcode-generator.com) and
+Now go to [The QR Code Generator](the-qrcode-generator.com) and press CTRL and V at the same time on your keyboard. This should paste your video link.
