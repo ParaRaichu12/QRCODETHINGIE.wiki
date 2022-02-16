@@ -1,1 +1,1 @@
-Now go to [WeVideo.com](wevideo.com) and create a new video. After doing this, go to "my media" and then go to "import". Choose your video file, and then drag it into the "video 1" tab in the editor.
+Now go to [WeVideo.com](wevideo.com) and create a new video. If prompted with the question: "personal or school?" click school. After doing this, go to "my media" and then go to "import". Choose your video file, and then drag it into the "video 1" tab in the editor.
