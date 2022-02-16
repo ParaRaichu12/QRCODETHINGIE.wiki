@@ -1,1 +1,1 @@
-Click "finish" and make sure "mark export as public" is turned on.
+Click "finish" and make sure "mark export as public" is turned on. You will shortly get emailed the link to the video. Copy that link by highlighting it, then press CTRL and C at the same time on your keyboard.
