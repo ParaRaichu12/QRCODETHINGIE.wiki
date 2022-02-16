@@ -1,0 +1,1 @@
+Now go to [The QR Code Generator](the-qrcode-generator.com) and
