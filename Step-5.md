@@ -1,0 +1,1 @@
+Go to your shelf, by taking your mouse pointer as far as it can go and click on the time. Now press "screen capture" and highlight the entire area that your QR code is in. After that, press "capture" and scan away! You're done!
